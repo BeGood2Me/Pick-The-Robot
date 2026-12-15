@@ -12,7 +12,7 @@ $urls = @(
   "https://picktherobot.com/robotics-as-a-service",
   "https://picktherobot.com/amr-vs-agv",
   "https://picktherobot.com/warehouse-robot-cost",
-  "https://picktherobot.com/blog/warehouse-robot-cost-2026"
+  "https://picktherobot.com/blog/warehouse-robot-cost-2027"
 )
 
 $bodyObj = @{

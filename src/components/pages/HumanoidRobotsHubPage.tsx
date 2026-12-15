@@ -87,7 +87,7 @@ export function HumanoidRobotsHubPage() {
           <h2 className="text-2xl font-semibold">Humanoid platforms we track</h2>
           <p className="mt-2 text-sm text-ink-muted">
             Research profiles — not ranked in the matcher. Readiness labels reflect public buyer
-            access as of 2026.
+            access as of 2027.
           </p>
           <div className="mt-6 space-y-4">
             {companies.map((company) => (

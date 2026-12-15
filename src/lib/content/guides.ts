@@ -137,7 +137,7 @@ export const GUIDE_PAGES: Record<string, GuidePageContent> = {
       },
     ],
     relatedLinks: [
-      { href: '/blog/warehouse-robot-cost-2026', label: 'Warehouse robot cost in 2026' },
+      { href: '/blog/warehouse-robot-cost-2027', label: 'Warehouse robot cost in 2027' },
       { href: '/warehouse-robots', label: 'Warehouse robot matcher' },
       { href: '/best/amr/ecommerce-warehouse', label: 'Best AMRs for e-commerce fulfillment' },
       { href: '/amr-vs-agv', label: 'AMR vs AGV' },
@@ -245,7 +245,7 @@ export const GUIDE_PAGES: Record<string, GuidePageContent> = {
       },
     ],
     relatedLinks: [
-      { href: '/blog/restaurant-serving-robot-cost', label: 'Serving robot cost deep dive (2026)' },
+      { href: '/blog/restaurant-serving-robot-cost', label: 'Serving robot cost deep dive (2027)' },
       { href: '/restaurant-robots', label: 'Restaurant robot matcher' },
       { href: '/robot-leasing-vs-buying', label: 'Lease vs buy' },
       { href: '/raas-pricing', label: 'RaaS pricing ranges' },

@@ -14,6 +14,7 @@ import {
   facilitySizeFit,
   restaurantScaleProxy,
 } from './shared';
+import { industryAlignmentBonus, profileIndustryTags } from './vendorIndustry';
 
 export function getVendorExclusionReason(
   profile: UserProfile,
@@ -94,6 +95,15 @@ export function scoreVendorForProfile(
 
   const sizeFit = facilitySizeFit(profileSize, vendor.idealFacilitySize, profile.category);
   useCaseFit = (useCaseFit + sizeFit) / 2;
+
+  const industryBonus = industryAlignmentBonus(
+    vendor.industries,
+    profileIndustryTags(profile),
+  );
+  if (industryBonus > 0) {
+    useCaseFit = clamp(useCaseFit + industryBonus);
+    tags.push('industry_match');
+  }
 
   if (profile.category === 'restaurant' && profile.seatsPerDay) {
     if (vendor.minCoversPerDay && profile.seatsPerDay < vendor.minCoversPerDay) {

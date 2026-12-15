@@ -74,7 +74,7 @@ export const HUMANOID_HUB = {
       ],
     },
     {
-      heading: 'What to deploy instead in 2026',
+      heading: 'What to deploy instead in 2027',
       bullets: [
         'Warehouse transport → AMRs or AGVs',
         'Picking pain → pick-assist AMRs',

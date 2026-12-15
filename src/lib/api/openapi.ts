@@ -10,7 +10,7 @@ const RATE_LIMIT_HEADERS = {
 const MATCH_USAGE_HEADERS = {
   'X-Usage-Limit': { schema: { type: 'integer' }, description: 'Monthly match quota' },
   'X-Usage-Remaining': { schema: { type: 'integer' } },
-  'X-Usage-Period': { schema: { type: 'string', example: '2026-08' } },
+  'X-Usage-Period': { schema: { type: 'string', example: '2027-01' } },
   'X-Usage-Used': { schema: { type: 'integer' } },
 };
 

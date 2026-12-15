@@ -12,7 +12,7 @@ export const WAREHOUSE_BUYERS_CHECKLIST_META = {
     'Free warehouse robot buyer checklist: 10 steps before AMR/AGV demos — workflow, WMS, pilot, and vendor questions.',
 } as const;
 
-export const WAREHOUSE_BUYERS_CHECKLIST_LAST_UPDATED = 'August 2026';
+export const WAREHOUSE_BUYERS_CHECKLIST_LAST_UPDATED = 'January 2027';
 
 export const WAREHOUSE_BUYERS_CHECKLIST_WHEN_TO_USE = [
   'Before scheduling vendor demos or sending an RFP',

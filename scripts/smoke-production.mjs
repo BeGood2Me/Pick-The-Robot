@@ -31,7 +31,7 @@ const paths = [
   '/api',
   '/blog',
   '/about',
-  '/blog/warehouse-robot-cost-2026',
+  '/blog/warehouse-robot-cost-2027',
   '/blog/topics/warehouse-automation',
 ];
 

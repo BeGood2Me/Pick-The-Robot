@@ -27,7 +27,8 @@
     "regions": [
       "US",
       "EU",
-      "UK"
+      "UK",
+      "APAC"
     ],
     "bestFor": [
       "dynamic layouts",
@@ -35,7 +36,7 @@
       "mid-size DCs"
     ],
     "strengths": [
-      "Collaborative pick-assist AMRs",
+      "LocusVector and pick-assist AMRs",
       "WMS integrations",
       "Fast pilot deployments"
     ],
@@ -92,8 +93,8 @@
   {
     "id": "wh-003",
     "slug": "6-river-systems",
-    "name": "6 River Systems",
-    "shortDescription": "Chuck AMRs for collaborative picking in ecommerce and retail fulfillment.",
+    "name": "6 River Systems (Chuck AMR)",
+    "shortDescription": "Chuck collaborative pick AMRs for ecommerce and retail fulfillment (Ocado Intelligent Automation).",
     "categories": [
       "warehouse"
     ],
@@ -115,7 +116,8 @@
     ],
     "regions": [
       "US",
-      "UK"
+      "UK",
+      "EU"
     ],
     "bestFor": [
       "high-SKU picking",
@@ -125,7 +127,7 @@
     "strengths": [
       "Chuck AMR pick-assist",
       "Quick setup",
-      "Flexible subscription models"
+      "Subscription and RaaS programs"
     ],
     "limitations": [
       "Limited pallet capabilities",
@@ -186,10 +188,102 @@
     "outboundUrl": "https://mobile-industrial-robots.com"
   },
   {
+    "id": "wh-006",
+    "slug": "greyorange",
+    "name": "GreyOrange",
+    "shortDescription": "Goods-to-person and pick-assist automation for large ecommerce and omnichannel fulfillment.",
+    "categories": [
+      "warehouse"
+    ],
+    "robotTypes": [
+      "picking_assist",
+      "amr"
+    ],
+    "industries": [
+      "ecommerce",
+      "3pl",
+      "retail_distribution"
+    ],
+    "idealFacilitySize": "large",
+    "budgetTier": "premium",
+    "deploymentComplexity": "high",
+    "acquisitionModelsSupported": [
+      "buy",
+      "lease",
+      "raas"
+    ],
+    "regions": [
+      "US",
+      "EU",
+      "APAC"
+    ],
+    "bestFor": [
+      "high pick density",
+      "ecommerce and 3PL scale",
+      "WMS-driven fulfillment"
+    ],
+    "strengths": [
+      "Goods-to-person and Ranger AMR lines",
+      "Fulfillment orchestration software",
+      "Strong APAC and global DC references"
+    ],
+    "limitations": [
+      "Longer integration than lightweight AMR pilots",
+      "Best with committed volume and IT support"
+    ],
+    "outboundUrl": "https://www.greyorange.com"
+  },
+  {
+    "id": "wh-007",
+    "slug": "seegrid",
+    "name": "Seegrid",
+    "shortDescription": "Vision-guided pallet trucks and tow tractors for manufacturing and distribution.",
+    "categories": [
+      "warehouse"
+    ],
+    "robotTypes": [
+      "pallet_mover",
+      "agv",
+      "amr"
+    ],
+    "industries": [
+      "manufacturing",
+      "automotive",
+      "food_beverage",
+      "logistics"
+    ],
+    "idealFacilitySize": "large",
+    "budgetTier": "mid",
+    "deploymentComplexity": "medium",
+    "acquisitionModelsSupported": [
+      "buy",
+      "lease"
+    ],
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "bestFor": [
+      "pallet transport at scale",
+      "manufacturing and assembly feed",
+      "sites with repeatable lanes"
+    ],
+    "strengths": [
+      "Vision-based navigation",
+      "Pallet truck and tow tractor portfolio",
+      "Fleet analytics"
+    ],
+    "limitations": [
+      "Less pick-assist focus",
+      "Cold-chain specs vary by model"
+    ],
+    "outboundUrl": "https://seegrid.com"
+  },
+  {
     "id": "cl-001",
     "slug": "softbank-robotics-whiz",
-    "name": "SoftBank Robotics (Whiz)",
-    "shortDescription": "Compact commercial vacuum robots for offices and light commercial spaces.",
+    "name": "Whiz (SoftBank Robotics)",
+    "shortDescription": "Compact commercial vacuum robots for offices, hotels, and light commercial carpet care.",
     "categories": [
       "cleaning"
     ],
@@ -338,12 +432,15 @@
     "budgetTier": "entry",
     "deploymentComplexity": "low",
     "acquisitionModelsSupported": [
-      "raas"
+      "raas",
+      "lease",
+      "buy"
     ],
     "regions": [
       "US",
       "UK",
-      "APAC"
+      "APAC",
+      "EU"
     ],
     "bestFor": [
       "trial deployments",
@@ -351,7 +448,7 @@
       "budget-conscious sites"
     ],
     "strengths": [
-      "Phantas and Scrubber models",
+      "Phantas and Ecobot scrubber lines",
       "Subscription-style offerings",
       "Compact form factors"
     ],
@@ -405,6 +502,98 @@
     "outboundUrl": "https://www.icecobotics.com"
   },
   {
+    "id": "cl-006",
+    "slug": "tennant",
+    "name": "Tennant",
+    "shortDescription": "Industrial and commercial autonomous scrubbers for retail, healthcare, and logistics floors.",
+    "categories": [
+      "cleaning"
+    ],
+    "robotTypes": [
+      "large_scrubber",
+      "industrial_cleaner"
+    ],
+    "industries": [
+      "retail",
+      "warehouse",
+      "healthcare",
+      "logistics"
+    ],
+    "idealFacilitySize": "large",
+    "budgetTier": "mid",
+    "deploymentComplexity": "medium",
+    "acquisitionModelsSupported": [
+      "buy",
+      "lease",
+      "raas"
+    ],
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "bestFor": [
+      "large hard-floor programs",
+      "retail and DC aisles",
+      "dealer-supported fleets"
+    ],
+    "strengths": [
+      "T7AMR and autonomous scrubber portfolio",
+      "Global service network",
+      "Mixed retail and industrial deployments"
+    ],
+    "limitations": [
+      "Not a carpet-vacuum specialist",
+      "Site mapping for complex layouts"
+    ],
+    "outboundUrl": "https://www.tennantco.com"
+  },
+  {
+    "id": "cl-007",
+    "slug": "lionsbot",
+    "name": "LionsBot",
+    "shortDescription": "Commercial scrubbers and vacuums with subscription cleaning robotics programs.",
+    "categories": [
+      "cleaning"
+    ],
+    "robotTypes": [
+      "office_cleaner",
+      "large_scrubber"
+    ],
+    "industries": [
+      "office",
+      "retail",
+      "hospitality",
+      "mixed_use"
+    ],
+    "idealFacilitySize": "medium",
+    "budgetTier": "entry",
+    "deploymentComplexity": "low",
+    "acquisitionModelsSupported": [
+      "raas",
+      "lease"
+    ],
+    "regions": [
+      "US",
+      "EU",
+      "APAC"
+    ],
+    "bestFor": [
+      "Mall and campus floors",
+      "RaaS-first cleaning trials",
+      "daily scrub and vacuum combos"
+    ],
+    "strengths": [
+      "RaaS-forward commercial line",
+      "Rapid pilot timelines",
+      "Strong presence in Asia-Pacific"
+    ],
+    "limitations": [
+      "Heavy industrial debris may need industrial-class scrubbers",
+      "US coverage varies by metro"
+    ],
+    "outboundUrl": "https://lionsbot.com"
+  },
+  {
     "id": "rs-001",
     "slug": "bear-robotics",
     "name": "Bear Robotics",
@@ -448,7 +637,7 @@
     ],
     "outboundUrl": "https://bearrobotics.ai",
     "minCoversPerDay": 80,
-    "maxCoversPerDay": 600
+    "maxCoversPerDay": 900
   },
   {
     "id": "rs-002",
@@ -486,7 +675,7 @@
       "staff shortage relief"
     ],
     "strengths": [
-      "PuduBot serving line",
+      "BellaBot and PuduBot serving lines",
       "Quick pilot",
       "Global deployment footprint"
     ],

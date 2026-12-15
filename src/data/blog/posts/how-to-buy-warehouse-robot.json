@@ -13,7 +13,7 @@
   "metaDescription": "Free warehouse robot buyer checklist: AMR vs AGV, integration budget, 60–90 day pilot, buy vs lease vs RaaS, plus questions to ask vendors.",
   "intro": "Use the checklist below before vendor demos — then read the step-by-step guide for problem definition, technology shortlisting, pilot design, and acquisition negotiation. Buying a warehouse robot works best when you start from a specific workflow problem, not from a sales catalog.",
   "publishedAt": "2026-07-16",
-  "updatedAt": "2026-07-23",
+  "updatedAt": "2027-01-15",
   "matcherCategory": "warehouse",
   "sections": [
     {
@@ -70,7 +70,7 @@
     }
   ],
   "relatedPostSlugs": [
-    "warehouse-robot-cost-2026",
+    "warehouse-robot-cost-2027",
     "amr-vs-agv-comparison",
     "robot-raas-vs-buying-explained"
   ],

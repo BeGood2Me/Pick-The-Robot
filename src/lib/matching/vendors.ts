@@ -9,7 +9,9 @@ export const VENDORS: Vendor[] = vendorData as Vendor[];
 
 /** Sponsored listings sort by match score; sponsored boost is applied in scoring. */
 export function compareVendorMatches(a: VendorMatch, b: VendorMatch): number {
-  return b.overallMatch - a.overallMatch;
+  const byScore = b.overallMatch - a.overallMatch;
+  if (byScore !== 0) return byScore;
+  return a.vendorName.localeCompare(b.vendorName);
 }
 
 /** Sponsored listings first, then alphabetical. */

@@ -33,9 +33,9 @@ describe('price band consistency', () => {
     expect(items[2]?.range).toBe(RESTAURANT_PRICE_BANDS.kitchenAutomationPurchase);
   });
 
-  it('matches warehouse guide and 2026 blog meta', () => {
+  it('matches warehouse guide and 2027 blog meta', () => {
     const guide = GUIDE_PAGES['warehouse-robot-cost'];
-    const post = getBlogPostBySlug('warehouse-robot-cost-2026');
+    const post = getBlogPostBySlug('warehouse-robot-cost-2027');
     expect(guide.sections[0]?.bullets?.[0]).toContain('150,000');
     expect(guide.sections[1]?.bullets?.[0]).toContain('8,000');
     expect(post?.metaDescription).toContain('$150k');
@@ -43,9 +43,9 @@ describe('price band consistency', () => {
     expect(post?.canonicalPath).toBe('/warehouse-robot-cost');
   });
 
-  it('matches cleaning guide and 2026 blog compact range', () => {
+  it('matches cleaning guide and 2027 blog compact range', () => {
     const guide = GUIDE_PAGES['cleaning-robot-cost'];
-    const post = getBlogPostBySlug('cleaning-robot-cost-2026');
+    const post = getBlogPostBySlug('cleaning-robot-cost-2027');
     expect(guide.sections[0]?.bullets?.[0]).toContain('15,000');
     expect(post?.sections[0]?.bullets?.[0]).toContain('15,000');
     expect(post?.metaDescription).toContain('$800');

@@ -7,7 +7,7 @@
     "autonomous mobile robot vs guided vehicle",
     "warehouse AMR comparison"
   ],
-  "title": "AMR vs AGV for warehouses: 2026 guide",
+  "title": "AMR vs AGV for warehouses: 2027 guide",
   "h1": "AMR vs AGV for warehouses",
   "metaDescription": "AMR vs AGV in depth: navigation, infrastructure cost, and when each wins in warehouses. Links to the comparison table and buyer checklist.",
   "intro": "AMRs navigate dynamically with sensors and software; AGVs follow fixed paths with floor infrastructure. The right choice depends on layout stability, payload, and how fast you need to deploy — not which acronym is newer.",
@@ -69,7 +69,7 @@
     }
   ],
   "relatedPostSlugs": [
-    "warehouse-robot-cost-2026",
+    "warehouse-robot-cost-2027",
     "how-to-buy-warehouse-robot"
   ],
   "relatedLinks": [

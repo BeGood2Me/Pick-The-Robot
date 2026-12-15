@@ -9,7 +9,7 @@ export const CLEANING_BUYERS_CHECKLIST_META = {
     'Free commercial cleaning robot buyer checklist: floor area, labor cost, RaaS vs buy, and vendor questions.',
 } as const;
 
-export const CLEANING_BUYERS_CHECKLIST_LAST_UPDATED = 'July 2026';
+export const CLEANING_BUYERS_CHECKLIST_LAST_UPDATED = 'January 2027';
 
 export const CLEANING_BUYERS_CHECKLIST_WHEN_TO_USE = [
   'Before scheduling vendor demos or sending an RFP',
@@ -59,7 +59,7 @@ export const CLEANING_BUYERS_CHECKLIST: BuyersChecklistItem[] = [
     step: 1,
     title: 'Measure floor area and cleaning frequency',
     summary: 'Daily m²/sq ft cleaned and shifts per week drive robot ROI more than headline price.',
-    href: '/blog/cleaning-robot-cost-2026',
+    href: '/blog/cleaning-robot-cost-2027',
     linkLabel: 'Cleaning robot cost ranges',
   },
   {

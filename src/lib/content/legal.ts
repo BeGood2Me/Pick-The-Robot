@@ -11,5 +11,5 @@ export const LEGAL_GOVERNING_LAW = 'Ireland';
 export const LEGAL_DATA_PROTECTION_AUTHORITY = 'Data Protection Commission (Ireland)';
 export const LEGAL_DPC_URL = 'https://www.dataprotection.ie/';
 
-export const PRIVACY_LAST_UPDATED = 'August 20, 2026';
-export const TERMS_LAST_UPDATED = 'August 20, 2026';
+export const PRIVACY_LAST_UPDATED = 'January 15, 2027';
+export const TERMS_LAST_UPDATED = 'January 15, 2027';

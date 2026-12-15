@@ -7,10 +7,11 @@ import {
 } from '@/lib/content/pseo';
 import { breadcrumbJsonLd } from '@/lib/seo/schema';
 import { JsonLd } from '@/lib/seo/jsonld';
+import { SITE_EDITION_YEAR } from '@/lib/content/site-year';
 import { siteMetadata } from '@/lib/seo/metadata';
 
 export const metadata = siteMetadata({
-  title: 'Best robots by facility type (2026)',
+  title: `Best robots by facility type (${SITE_EDITION_YEAR})`,
   description:
     'Best AMR, AGV, pick-assist, and cleaning robots for e-commerce warehouses, offices, and restaurants — vendor shortlists plus the free matcher.',
   path: BEST_HUB_PATH,

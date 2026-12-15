@@ -8,7 +8,7 @@ export const METHODOLOGY_META = {
     'How PickTheRobot scores home robot vacuums and business robots: rules-based weights, public specs vs vendor ranking, affiliate disclosure, and what we do not guarantee.',
 } as const;
 
-export const METHODOLOGY_LAST_UPDATED = 'September 2026';
+export const METHODOLOGY_LAST_UPDATED = 'January 2027';
 
 /** Short bullets for About page and other summaries. */
 export const METHODOLOGY_SUMMARY = [
@@ -53,6 +53,7 @@ export const MATCH_CONFIDENCE_EXPLAINER = {
 
 export const VENDOR_RANKING_RULES = [
   'Vendors must support your category, recommended robot type, acquisition model, and listed region to appear in the shortlist.',
+  'Vendor use-case fit includes a small boost when the vendor’s listed industries align with signals inferred from your answers (environment, venue type, pain point, and scale).',
   'Overall match combines the same three dimensions, weighted toward use-case and economic fit for vendor comparison.',
   'Vendors below a minimum match threshold are excluded and may show an explanatory reason.',
   'Sponsored vendors receive a small score adjustment (+3 points) only when overall match is already at least 40 — enough to break ties among similar fits, not to promote irrelevant vendors.',

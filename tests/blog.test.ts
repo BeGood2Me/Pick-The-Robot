@@ -26,7 +26,7 @@ describe('blog content', () => {
   });
 
   it('resolves related posts within the cluster', () => {
-    const post = getBlogPostBySlug('warehouse-robot-cost-2026');
+    const post = getBlogPostBySlug('warehouse-robot-cost-2027');
     expect(post).toBeDefined();
     const related = getRelatedPosts(post!);
     expect(related.length).toBeGreaterThan(0);
@@ -51,14 +51,16 @@ describe('blog content', () => {
 
   it('canonicalizes blog twins to standalone guides', () => {
     expect(getBlogPostBySlug('amr-vs-agv-comparison')?.canonicalPath).toBe('/amr-vs-agv');
-    expect(getBlogPostBySlug('cleaning-robot-cost-2026')?.canonicalPath).toBe('/cleaning-robot-cost');
+    expect(getBlogPostBySlug('cleaning-robot-cost-2027')?.canonicalPath).toBe('/cleaning-robot-cost');
     expect(getBlogPostBySlug('raas-cleaning-robots-guide')?.canonicalPath).toBe(
       '/cleaning-robots-as-a-service',
     );
     expect(getBlogPostBySlug('robot-raas-vs-buying-explained')?.canonicalPath).toBe(
       '/robot-leasing-vs-buying',
     );
-    expect(getBlogPostBySlug('warehouse-robot-cost-2026')?.canonicalPath).toBeUndefined();
+    expect(getBlogPostBySlug('warehouse-robot-cost-2027')?.canonicalPath).toBe(
+      '/warehouse-robot-cost',
+    );
   });
 
   it('points the empty humanoid pillar at the humanoid hub', () => {

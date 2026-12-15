@@ -289,6 +289,61 @@ describe('vendor scoring', () => {
     );
     expect(reason).toContain('APAC');
   });
+
+  it('tags industry_match when vendor industries align with profile', () => {
+    const vendor = getVendorById('wh-006')!;
+    const ecommerceProfile: WarehouseProfile = {
+      ...warehouseProfile,
+      mainPainPoint: 'picking',
+      picksPerDay: 12_000,
+      ordersPerDay: 4_000,
+    };
+    const scored = scoreVendorForProfile(ecommerceProfile, vendor, 'picking_assist', 'raas');
+    expect(scored.tags).toContain('industry_match');
+    expect(scored.overallMatch).toBeGreaterThan(
+      scoreVendorForProfile(
+        { ...ecommerceProfile, picksPerDay: 200, ordersPerDay: 50, mainPainPoint: 'pallet_movement', loadType: 'pallets' },
+        vendor,
+        'pallet_mover',
+        'buy',
+      ).overallMatch,
+    );
+  });
+
+  it('tags cleaning vendors when industries match the environment', () => {
+    const industrialVendor = getVendorById('cl-003')!;
+    const lionsbot = getVendorById('cl-007')!;
+    const industrialProfile: CleaningProfile = {
+      ...cleaningProfile,
+      environmentType: 'industrial',
+      messLevel: 'heavy',
+      cleaningType: 'scrub',
+    };
+    const officeProfile: CleaningProfile = {
+      ...cleaningProfile,
+      environmentType: 'office',
+      messLevel: 'light',
+      cleaningType: 'vacuum',
+      floorSurface: 'carpet',
+    };
+    const industrialScore = scoreVendorForProfile(
+      industrialProfile,
+      industrialVendor,
+      'industrial_cleaner',
+      'lease',
+    );
+    const officeScore = scoreVendorForProfile(
+      officeProfile,
+      lionsbot,
+      'office_cleaner',
+      'raas',
+    );
+    expect(industrialScore.tags).toContain('industry_match');
+    expect(officeScore.tags).toContain('industry_match');
+    expect(
+      scoreVendorForProfile(officeProfile, industrialVendor, 'industrial_cleaner', 'lease').tags,
+    ).not.toContain('industry_match');
+  });
 });
 
 describe('generateRecommendation integration', () => {

@@ -15,7 +15,7 @@ export const RESTAURANT_BUYERS_CHECKLIST_META = {
     'Free restaurant robot buyer checklist: covers, layout, peak hours, lease vs buy, and vendor questions.',
 } as const;
 
-export const RESTAURANT_BUYERS_CHECKLIST_LAST_UPDATED = 'August 2026';
+export const RESTAURANT_BUYERS_CHECKLIST_LAST_UPDATED = 'January 2027';
 
 export const RESTAURANT_BUYERS_CHECKLIST_WHEN_TO_USE = [
   'Before scheduling vendor demos or comparing lease quotes',

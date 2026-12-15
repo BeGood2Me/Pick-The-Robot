@@ -64,7 +64,7 @@ function buildSummary(answers: HomeVacuumAnswers, top: HomeProductMatch): string
       : answers.mopNeeded === 'nice_to_have'
         ? 'where mopping is optional'
         : 'without mopping';
-  return `For ${floorLabel(answers)} in a ${answers.homeSize} home (${petLabel(answers)}, ${mopBit}), ${top.product.brand} ${top.product.name} is the closest spec match in this catalog at ${Math.round(top.score.overallMatch)}% overall fit. This is a rules-based shortlist from public specs — not a lab ranking or a “best robot vacuum 2026” list. Confirm current price, firmware, and features on the retailer or manufacturer page.`;
+  return `For ${floorLabel(answers)} in a ${answers.homeSize} home (${petLabel(answers)}, ${mopBit}), ${top.product.brand} ${top.product.name} is the closest spec match in this catalog at ${Math.round(top.score.overallMatch)}% overall fit. This is a rules-based shortlist from public specs — not a lab ranking or a “best robot vacuum 2027” list. Confirm current price, firmware, and features on the retailer or manufacturer page.`;
 }
 
 function uniqueMessages(items: string[], limit: number): string[] {

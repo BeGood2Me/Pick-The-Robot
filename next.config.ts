@@ -33,6 +33,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/blog/warehouse-robot-cost-2026',
+        destination: '/blog/warehouse-robot-cost-2027',
+        permanent: true,
+      },
+      {
+        source: '/blog/cleaning-robot-cost-2026',
+        destination: '/blog/cleaning-robot-cost-2027',
+        permanent: true,
+      },
+      {
         source: '/favicon.svg',
         destination: '/images/brand/picktherobot-robot-mark.svg',
         permanent: true,
