@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { DM_Sans, Space_Grotesk } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { AnalyticsConsentProvider } from '@/components/analytics/AnalyticsConsentProvider';
 import { AnalyticsProvider } from '@/components/analytics/AnalyticsProvider';
 import { VendorEntitlementsLoader } from '@/components/vendor/VendorEntitlementsLoader';
@@ -21,7 +22,7 @@ const display = Space_Grotesk({
   variable: '--font-display',
   display: 'swap',
   adjustFontFallback: true,
-  preload: true,
+  preload: false,
 });
 
 const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
@@ -78,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </AnalyticsProvider>
         </AnalyticsConsentProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

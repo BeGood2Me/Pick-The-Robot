@@ -92,6 +92,11 @@
     animation: fade-up 0.45s ease-out both;
   }
 
+  .perf-defer-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 480px;
+  }
+
   .animate-pulse-soft {
     animation: pulse-soft 2.4s ease-in-out infinite;
   }

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { FaqBlock } from '@/components/content/FaqBlock';
 import { Badge } from '@/components/ui/Badge';
-import { VendorMonogram } from '@/components/brand/VendorMonogram';
+import { InitialsBadge } from '@/components/brand/InitialsBadge';
 import {
   DEPLOYABLE_MATCHER_HREF,
   DEPLOYABLE_MATCHER_LABEL,
@@ -65,7 +65,7 @@ export function HumanoidRobotsHubPage() {
         </section>
 
         {HUMANOID_HUB.sections.map((section) => (
-          <section key={section.heading} className="mt-8 card">
+          <section key={section.heading} className="perf-defer-section mt-8 card">
             <h2 className="text-lg font-semibold">{section.heading}</h2>
             {'paragraphs' in section &&
               section.paragraphs.map((p) => (
@@ -83,7 +83,7 @@ export function HumanoidRobotsHubPage() {
           </section>
         ))}
 
-        <section className="mt-10">
+        <section className="perf-defer-section mt-10">
           <h2 className="text-2xl font-semibold">Humanoid platforms we track</h2>
           <p className="mt-2 text-sm text-ink-muted">
             Research profiles — not ranked in the matcher. Readiness labels reflect public buyer
@@ -96,7 +96,7 @@ export function HumanoidRobotsHubPage() {
                 className="card flex flex-wrap items-center justify-between gap-4"
               >
                 <div className="flex min-w-0 gap-3">
-                  <VendorMonogram name={company.name} size="sm" />
+                  <InitialsBadge name={company.name} size="sm" />
                   <div className="min-w-0">
                     <Link
                       href={humanoidProfilePath(company.slug)}

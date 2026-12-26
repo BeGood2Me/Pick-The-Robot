@@ -97,7 +97,7 @@ export function BestForPage({ page }: { page: ResolvedBestForPage }) {
           </ul>
         </section>
 
-        <section className="mt-10 overflow-x-auto">
+        <section className="perf-defer-section mt-10 overflow-x-auto">
           <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
             <caption className="mb-3 text-left text-lg font-semibold text-ink">
               {robotTypeLabel} vendor comparison for {environment.name}
@@ -149,7 +149,7 @@ export function BestForPage({ page }: { page: ResolvedBestForPage }) {
           />
         )}
 
-        <section className="mt-10 card">
+        <section className="perf-defer-section mt-10 card">
           <h2 className="text-lg font-semibold">How these robots fit {environment.name}</h2>
           <p className="mt-3 text-sm text-ink-muted">{environment.description}</p>
           <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
@@ -213,7 +213,7 @@ export function BestForPage({ page }: { page: ResolvedBestForPage }) {
           </section>
         )}
 
-        <div className="mt-10">
+        <div className="perf-defer-section mt-10">
           <FaqBlock items={page.faqs} title="Frequently asked questions" defaultOpen={null} />
         </div>
 

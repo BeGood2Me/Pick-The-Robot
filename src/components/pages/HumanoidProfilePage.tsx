@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { Badge } from '@/components/ui/Badge';
-import { VendorMonogram } from '@/components/brand/VendorMonogram';
+import { InitialsBadge } from '@/components/brand/InitialsBadge';
 import {
   getAllHumanoids,
   getHumanoidBySlug,
@@ -52,7 +52,7 @@ export function HumanoidProfilePage({ slug }: { slug: string }) {
 
         <div className="mt-4 flex flex-wrap items-start justify-between gap-4">
           <div className="flex gap-4">
-            <VendorMonogram name={company.name} size="md" />
+            <InitialsBadge name={company.name} size="md" />
             <div>
               <p className="text-sm font-medium text-accent">Research profile — not in matcher</p>
               <h1 className="mt-1 font-display text-4xl font-semibold">{company.name}</h1>
