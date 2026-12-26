@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { DM_Sans, Space_Grotesk } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
-import { SpeedInsights } from '@vercel/speed-insights/next';
 import { AnalyticsConsentProvider } from '@/components/analytics/AnalyticsConsentProvider';
 import { AnalyticsProvider } from '@/components/analytics/AnalyticsProvider';
 import { VendorEntitlementsLoader } from '@/components/vendor/VendorEntitlementsLoader';
@@ -79,7 +78,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </AnalyticsProvider>
         </AnalyticsConsentProvider>
         <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );
